@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Coffe Online</string>
+    <string name="coffe_house">Coffe\n<font color="#F1953e">H</font>ouse</string>
+    <string name="coffee_house2">Coffee <font color="#F1953e">H</font>ouse</string>
+</resources>

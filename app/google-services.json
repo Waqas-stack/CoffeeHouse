@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377233300989",
+    "project_id": "coffeonline-39d46",
+    "storage_bucket": "coffeonline-39d46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377233300989:android:26bf5d905d2536de824d94",
+        "android_client_info": {
+          "package_name": "com.example.coffeonline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc8gz9ROXn6upGlmPNrUQ3DnxT-tkJQLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
